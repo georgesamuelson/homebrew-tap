@@ -8,7 +8,7 @@ cask "dracua" do
   homepage "https://georgesamuelson.github.io/dracua/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Dracua.app"
   binary "#{appdir}/Dracua.app/Contents/Helpers/dracua"
